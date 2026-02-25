@@ -52,9 +52,9 @@ const getToken = () =>
 // ─────────────────────────────────────────────────────────────────────────────
 // TOGGLE THIS BLOCK to switch between "broken" and "correct" behaviour:
 // ─────────────────────────────────────────────────────────────────────────────
-//beforeEach(() => {
-//  todoRepo.reset(); // Comment this out (and the braces) to see test 2 fail.
-//});
+beforeEach(() => {
+  todoRepo.reset(); // Comment this out (and the braces) to see test 2 fail.
+});
 // ─────────────────────────────────────────────────────────────────────────────
 
 describe("Isolation demo", () => {
